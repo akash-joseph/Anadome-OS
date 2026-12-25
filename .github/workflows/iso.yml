@@ -1,0 +1,29 @@
+name: Build Anadome ISO
+
+on:
+  workflow_dispatch:
+
+# Needed to attach the finished ISO to a release
+permissions:
+  contents: write
+
+jobs:
+  iso:
+    runs-on: ubuntu-latest
+    container:
+      image: debian:trixie
+      options: --privileged
+    steps:
+      - name: Install build tools
+        run: |
+          apt-get update
+          apt-get install -y live-build librsvg2-bin fonts-inter ca-certificates cargo rustc build-essential pkg-config libgtk-3-dev gh
+      - uses: actions/checkout@v4
+      - name: Build
+        run: bash iso/build.sh
+      # A release, because a file this large does not fit a free private repository's artifacts
+      - name: Publish the ISO
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: gh release create "build-$GITHUB_RUN_NUMBER" iso/anadome.iso --target "$GITHUB_SHA" --title "Anadome build $GITHUB_RUN_NUMBER" --notes "Test build"
