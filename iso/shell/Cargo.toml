@@ -1,0 +1,11 @@
+[package]
+name = "anadome-shell"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+gtk = "0.18"
+
+[profile.release]
+lto = true
+strip = true
