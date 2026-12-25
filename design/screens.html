@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Anadome screen designs</title>
+<style>
+  body { margin: 0; padding: 16px; background: #0b1115; color: #f2ede4; font: 14px Inter, "Segoe UI", sans-serif; }
+  h2 { font-size: 14px; margin: 18px auto 8px; max-width: 1280px; }
+  svg.screen { display: block; width: 100%; max-width: 1280px; margin: auto; border-radius: 8px; }
+  text { font-family: Inter, "Segoe UI", sans-serif; font-size: 14px; fill: #16232b; }
+  .light { fill: #f2ede4; }
+  .muted { fill: #6d675d; }
+  .b { font-weight: 600; }
+  .c { text-anchor: middle; }
+  .wb path { stroke: #000; stroke-opacity: .55; stroke-width: 1.5; stroke-linecap: round; opacity: 0; } .wb:hover path { opacity: 1; }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute">
+  <!-- One icon family: rounded square, flat ground, one simple mark -->
+  <symbol id="logo" viewBox="0 0 64 64"><circle cx="32" cy="32" r="28" fill="#2F6FED"/><circle cx="32" cy="32" r="11" fill="#fff"/></symbol>
+  <symbol id="files" viewBox="0 0 64 64"><path d="M2 31C2 12 14 2 32 2s30 10 30 29v19c0 8-4 12-12 12H14C6 62 2 58 2 50z" fill="#2F6FED"/><path d="M15 25h13l5 5h16v19H15z" fill="#fff" stroke="#fff" stroke-width="4" stroke-linejoin="round"/><circle cx="32" cy="15" r="3.5" fill="#F2A33C"/></symbol>
+  <symbol id="web" viewBox="0 0 64 64"><path d="M2 31C2 12 14 2 32 2s30 10 30 29v19c0 8-4 12-12 12H14C6 62 2 58 2 50z" fill="#1C9C9A"/><circle cx="32" cy="36" r="17" fill="none" stroke="#fff" stroke-width="4"/><path d="M39 29l-4 10-10 4 4-10z" fill="#F2A33C"/></symbol>
+  <symbol id="term" viewBox="0 0 64 64"><path d="M2 31C2 12 14 2 32 2s30 10 30 29v19c0 8-4 12-12 12H14C6 62 2 58 2 50z" fill="#16232B"/><path d="M18 27l10 9-10 9" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M34 46h13" stroke="#F2A33C" stroke-width="5" stroke-linecap="round"/></symbol>
+  <symbol id="note" viewBox="0 0 64 64"><path d="M2 31C2 12 14 2 32 2s30 10 30 29v19c0 8-4 12-12 12H14C6 62 2 58 2 50z" fill="#FFFFFF"/><path d="M2 31C2 12 14 2 32 2s30 10 30 29v19c0 8-4 12-12 12H14C6 62 2 58 2 50z" fill="none" stroke="#16232B" stroke-opacity=".14" stroke-width="1.5"/><path d="M18 27h28M18 37h28" stroke="#2F6FED" stroke-width="5" stroke-linecap="round"/><path d="M18 47h16" stroke="#F2A33C" stroke-width="5" stroke-linecap="round"/></symbol>
+  <symbol id="photo" viewBox="0 0 64 64"><path d="M2 31C2 12 14 2 32 2s30 10 30 29v19c0 8-4 12-12 12H14C6 62 2 58 2 50z" fill="#8FBDF9"/><circle cx="32" cy="24" r="8" fill="#F2A33C"/><path d="M10 52a15 15 0 0 1 27-6a12 12 0 0 1 18 6z" fill="#fff"/></symbol>
+  <symbol id="music" viewBox="0 0 64 64"><path d="M2 31C2 12 14 2 32 2s30 10 30 29v19c0 8-4 12-12 12H14C6 62 2 58 2 50z" fill="#6C5CE7"/><path d="M17 43v-7a15 15 0 0 1 30 0v7" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/><rect x="13" y="38" width="11" height="15" rx="5" fill="#fff"/><rect x="40" y="38" width="11" height="15" rx="5" fill="#fff"/><circle cx="32" cy="43" r="3.5" fill="#F2A33C"/></symbol>
+  <symbol id="set" viewBox="0 0 64 64"><path d="M2 31C2 12 14 2 32 2s30 10 30 29v19c0 8-4 12-12 12H14C6 62 2 58 2 50z" fill="#66737F"/><circle cx="32" cy="35" r="17" fill="none" stroke="#fff" stroke-width="5"/><circle cx="32" cy="35" r="6" fill="#fff"/><path d="M32 35l12-12" stroke="#fff" stroke-width="4"/><circle cx="44" cy="23" r="5" fill="#F2A33C"/></symbol>
+  <symbol id="get" viewBox="0 0 64 64"><path d="M2 31C2 12 14 2 32 2s30 10 30 29v19c0 8-4 12-12 12H14C6 62 2 58 2 50z" fill="#2F6FED"/><path d="M32 18v22M23 33l9 9 9-9" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 51h24" stroke="#F2A33C" stroke-width="5" stroke-linecap="round"/></symbol>
+  <symbol id="folder" viewBox="0 0 64 52"><path d="M2 22C2 9 10 2 20 2s18 7 18 14z" fill="#1F57C9"/><rect x="2" y="12" width="60" height="38" rx="9" fill="#2F6FED"/><path d="M2 24h60" stroke="#fff" stroke-opacity=".35" stroke-width="2"/></symbol>
+  <linearGradient id="gFiles" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7cc4f5"/><stop offset="1" stop-color="#2f7fd1"/></linearGradient><linearGradient id="gWeb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fe0d0"/><stop offset="1" stop-color="#178f9e"/></linearGradient><linearGradient id="gTerm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a5563"/><stop offset="1" stop-color="#161b22"/></linearGradient><linearGradient id="gNote" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6d6"/><stop offset="1" stop-color="#ffd977"/></linearGradient><linearGradient id="gPhoto" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe6ff"/><stop offset="1" stop-color="#6fb1ee"/></linearGradient><linearGradient id="gMusic" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9a8b"/><stop offset="1" stop-color="#e8536b"/></linearGradient><linearGradient id="gSet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfd6de"/><stop offset="1" stop-color="#7d8794"/></linearGradient><linearGradient id="gGet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd08a"/><stop offset="1" stop-color="#f09a3e"/></linearGradient><linearGradient id="gShine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-opacity=".45" stop-color="#ffffff"/><stop offset=".6" stop-opacity="0" stop-color="#ffffff"/></linearGradient><filter id="lift" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.4" flood-opacity=".25"/></filter><filter id="frost" x="0" y="0" width="1280" height="800" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="28" edgeMode="duplicate"/></filter><linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7F8FB"/><stop offset=".55" stop-color="#DCE8FF"/><stop offset="1" stop-color="#B9D0FF"/></linearGradient><symbol id="wall" viewBox="0 0 1280 800"><rect width="1280" height="800" fill="url(#gSky)"/></symbol>
+  <symbol id="bar" viewBox="0 0 1280 30"><use href="#logo" x="12" y="5" width="20" height="20"/><text x="1268" y="20" text-anchor="end">Fri 25 Dec  10:30</text><g fill="none" stroke="#16232b" stroke-width="1.8"><path d="M1086 13q10-9 20 0M1090 17q6-5 12 0"/><rect x="1118" y="10" width="20" height="10" rx="2"/></g><circle cx="1096" cy="21" r="2" fill="#16232b"/><rect x="1121" y="13" width="11" height="4" fill="#16232b"/></symbol>
+  <symbol id="dock" viewBox="0 0 600 72"><use href="#files" x="12" y="10" width="52" height="52"/><use href="#web" x="74" y="10" width="52" height="52"/><use href="#note" x="136" y="10" width="52" height="52"/><use href="#photo" x="198" y="10" width="52" height="52"/><use href="#music" x="260" y="10" width="52" height="52"/><use href="#term" x="322" y="10" width="52" height="52"/><use href="#set" x="384" y="10" width="52" height="52"/><path d="M452 14v44" stroke="#16232b" stroke-opacity=".25"/><use href="#folder" x="468" y="15" width="52" height="42"/><g fill="#fff" fill-opacity=".8" stroke="#6b7480" stroke-width="2"><path d="M538 22h38l-4 36h-30z"/><path d="M534 22h46M549 22v-6h16v6" fill="none"/></g></symbol>
+</svg>
+
+<h2>1. Boot screen</h2>
+<svg class="screen" viewBox="0 0 1280 800">
+  <use href="#wall" width="1280" height="800"/>
+  <text x="644" y="410" class="c" style="font-size:40px;letter-spacing:8px">ANADOME</text>
+  <rect x="540" y="560" width="200" height="4" rx="2" fill="#16232b" fill-opacity=".15"/>
+  <rect x="540" y="560" width="110" height="4" rx="2" fill="#2F6FED"/>
+</svg>
+
+<h2>2. Desktop</h2>
+<svg class="screen" viewBox="0 0 1280 800">
+  <use href="#wall" width="1280" height="800"/>
+  <clipPath id="bar2"><rect x="0" y="0" width="1280" height="30" rx="0"/></clipPath><g clip-path="url(#bar2)"><use href="#wall" width="1280" height="800" filter="url(#frost)"/></g><rect x="0" y="0" width="1280" height="30" rx="0" fill="#fff" fill-opacity=".62" stroke="#fff" stroke-opacity=".55"/><use href="#bar" width="1280" height="30"/>
+  <text x="44" y="20" class="b">Desktop</text><text x="124" y="20">File</text><text x="170" y="20">Edit</text><text x="218" y="20">View</text><text x="274" y="20">Help</text>
+  <rect x="28" y="56" width="220" height="150" rx="22" fill="#fff" fill-opacity=".5" stroke="#fff"/><text x="48" y="90" class="muted b">DECEMBER</text><text x="48" y="156" style="font-size:56px;font-weight:600">25</text><text x="48" y="186" class="muted">Friday</text><rect x="28" y="222" width="220" height="132" rx="22" fill="#fff" fill-opacity=".5" stroke="#fff"/><text x="48" y="256" class="b">Today</text><circle cx="54" cy="282" r="6" fill="none" stroke="#F2A33C" stroke-width="2"/><text x="70" y="287">Review designs</text><circle cx="54" cy="314" r="6" fill="none" stroke="#F2A33C" stroke-width="2"/><text x="70" y="319">Test the USB boot</text>
+  <clipPath id="dock2"><rect x="340" y="716" width="600" height="72" rx="24"/></clipPath><g clip-path="url(#dock2)"><use href="#wall" width="1280" height="800" filter="url(#frost)"/></g><rect x="340" y="716" width="600" height="72" rx="24" fill="#fff" fill-opacity=".28" stroke="#fff" stroke-opacity=".55"/><use href="#dock" x="340" y="716" width="600" height="72"/>
+</svg>
+
+<h2>3. Anadome Files</h2>
+<svg class="screen" viewBox="0 0 1280 800">
+  <use href="#wall" width="1280" height="800"/>
+  <clipPath id="bar3"><rect x="0" y="0" width="1280" height="30" rx="0"/></clipPath><g clip-path="url(#bar3)"><use href="#wall" width="1280" height="800" filter="url(#frost)"/></g><rect x="0" y="0" width="1280" height="30" rx="0" fill="#fff" fill-opacity=".62" stroke="#fff" stroke-opacity=".55"/><use href="#bar" width="1280" height="30"/>
+  <text x="44" y="20" class="b">Files</text><text x="100" y="20">File</text><text x="146" y="20">Edit</text><text x="194" y="20">View</text><text x="250" y="20">Go</text>
+  <clipPath id="win"><rect x="180" y="90" width="920" height="580" rx="24"/></clipPath><g clip-path="url(#win)"><use href="#wall" width="1280" height="800" filter="url(#frost)"/></g><rect x="180" y="90" width="920" height="580" rx="24" fill="#fff" fill-opacity=".72" stroke="#fff" stroke-opacity=".55"/>
+  <path d="M192 90h188v580H192a12 12 0 0 1-12-12V102a12 12 0 0 1 12-12z" fill="#fff" fill-opacity=".22"/>
+  <g class="wb"><g><title>Close</title><circle cx="206" cy="115" r="7" fill="#FF5F57"/><path d="M203 112l6 6M209 112l-6 6"/></g><g><title>Minimize</title><circle cx="228" cy="115" r="7" fill="#FEBC2E"/><path d="M224 115h8"/></g><g><title>Maximize</title><circle cx="250" cy="115" r="7" fill="#28C840"/><path d="M246 115h8M250 111v8"/></g></g>
+  <text x="200" y="164" class="muted b" style="font-size:12px">Places</text>
+  <rect x="190" y="176" width="180" height="30" rx="7" fill="#2F6FED"/>
+  <text x="206" y="196" class="b" style="fill:#fff">Home</text><text x="206" y="230">Documents</text><text x="206" y="264">Downloads</text><text x="206" y="298">Pictures</text><text x="206" y="332">Music</text><text x="206" y="366">Trash</text>
+  <text x="404" y="123" class="b" style="font-size:17px">&#8249;  &#8250;    Home</text>
+  <rect x="728" y="102" width="150" height="30" rx="15" fill="#ece6da"/><text x="753" y="122" class="c b">Icons</text><text x="803" y="122" class="c">List</text><text x="849" y="122" class="c">Cols</text>
+  <rect x="894" y="102" width="190" height="30" rx="15" fill="#ece6da"/><text x="908" y="122" class="muted">Search</text>
+  <path d="M380 146h720" stroke="#e3ddd1"/>
+  <use href="#folder" x="420" y="180" width="76" height="62"/><text x="458" y="264" class="c">Documents</text>
+  <use href="#folder" x="560" y="180" width="76" height="62"/><text x="598" y="264" class="c">Downloads</text>
+  <use href="#folder" x="700" y="180" width="76" height="62"/><text x="738" y="264" class="c">Music</text>
+  <use href="#folder" x="840" y="180" width="76" height="62"/><text x="878" y="264" class="c">Pictures</text>
+  <use href="#folder" x="980" y="180" width="76" height="62"/><text x="1018" y="264" class="c">Projects</text>
+  <use href="#note" x="428" y="310" width="60" height="60"/><text x="458" y="394" class="c">Notes.txt</text>
+  <use href="#photo" x="568" y="310" width="60" height="60"/><text x="598" y="394" class="c">Holiday.jpg</text>
+  <path d="M380 636h720" stroke="#e3ddd1"/><text x="740" y="658" class="c muted" style="font-size:12px">7 items</text>
+  <clipPath id="dock3"><rect x="340" y="716" width="600" height="72" rx="24"/></clipPath><g clip-path="url(#dock3)"><use href="#wall" width="1280" height="800" filter="url(#frost)"/></g><rect x="340" y="716" width="600" height="72" rx="24" fill="#fff" fill-opacity=".28" stroke="#fff" stroke-opacity=".55"/><use href="#dock" x="340" y="716" width="600" height="72"/>
+</svg>
+
+<h2>4. App launcher</h2>
+<svg class="screen" viewBox="0 0 1280 800">
+  <use href="#wall" width="1280" height="800"/>
+  <use href="#wall" width="1280" height="800" filter="url(#frost)"/><rect width="1280" height="800" fill="#fff" fill-opacity=".35"/>
+  <rect x="440" y="90" width="400" height="42" rx="14" fill="#fff" fill-opacity=".8" stroke="#fff"/><text x="462" y="117" class="muted">Search apps and files</text>
+  <use href="#files" x="270" y="220" width="96" height="96"/><text x="318" y="346" class="c">Files</text>
+  <use href="#web" x="427" y="220" width="96" height="96"/><text x="475" y="346" class="c">Web</text>
+  <use href="#note" x="584" y="220" width="96" height="96"/><text x="632" y="346" class="c">Notes</text>
+  <use href="#photo" x="741" y="220" width="96" height="96"/><text x="789" y="346" class="c">Photos</text>
+  <use href="#music" x="898" y="220" width="96" height="96"/><text x="946" y="346" class="c">Music</text>
+  <use href="#term" x="270" y="400" width="96" height="96"/><text x="318" y="526" class="c">Terminal</text>
+  <use href="#set" x="427" y="400" width="96" height="96"/><text x="475" y="526" class="c">Settings</text>
+  <use href="#get" x="584" y="400" width="96" height="96"/><text x="632" y="526" class="c">Install Claude</text>
+</svg>
+
+</body>
+</html>
