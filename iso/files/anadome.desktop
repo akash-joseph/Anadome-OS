@@ -1,0 +1,4 @@
+[Desktop Entry]
+Type=Application
+Name=Anadome
+Exec=/usr/local/bin/anadome-session

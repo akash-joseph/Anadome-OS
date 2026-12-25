@@ -1,0 +1,8 @@
+#!/bin/sh
+# Starts the Anadome desktop.
+feh --no-fehbg --bg-fill /usr/share/backgrounds/anadome.png
+# Frosted glass needs the graphics card; fall back to plain transparency without it
+picom -b --config /etc/anadome/picom.conf || picom -b --backend xrender
+nm-applet &
+anadome-shell &
+exec xfwm4
