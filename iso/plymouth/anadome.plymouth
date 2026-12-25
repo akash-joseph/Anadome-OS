@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=Anadome
+Description=Light Anadome boot screen
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/anadome
+ScriptFile=/usr/share/plymouth/themes/anadome/anadome.script
