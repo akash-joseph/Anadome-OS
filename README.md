@@ -1,32 +1,23 @@
 # Anadome 0.1
 
-A calm, light desktop based on Xubuntu 24.04. Student project, not affiliated with Ubuntu or Canonical.
+A light, fast desktop OS with its own boot screen and desktop, built on the Linux kernel and a minimal Debian 13. A student project.
 
-**Status: not yet tested on a real Xubuntu system.** `design/preview.html` is a mockup, not a screenshot.
+## Build the ISO
 
-## Install (in a virtual machine first)
+Actions tab, "Build Anadome ISO", Run workflow. The finished `anadome.iso` appears under Releases.
 
-1. Install Xubuntu 24.04 in a virtual machine.
-2. Copy this `anadome` folder into it.
-3. In a terminal inside that folder, run `sudo bash install.sh`.
-4. Restart.
+## What is where
 
-To apply the desktop settings again: `anadome-first-login --force`.
-This replaces the items in your dock.
-
-## Design rules
-
-| | |
+| Path | Contents |
 |---|---|
-| Ink | `#16232b` |
-| Sea | `#2f4a55` |
-| Paper | `#f2ede4` |
-| Amber (accent, used sparingly) | `#e0a458` |
-| Type | Inter |
+| `iso/shell` | Menu bar, dock, launcher and widgets (Rust) |
+| `iso/plymouth`, `iso/art` | Boot screen |
+| `iso/files` | Session, window theme and settings |
+| `iso/icons` | App icons |
+| `design` | Screen designs and brand colors |
 
-No glows, no rainbow gradients, no decoration that does nothing.
+`install.sh` and `desktop/` belong to the earlier Xubuntu version and are not part of the ISO.
 
-## Not in 0.1
+## Status
 
-Boot screen, installer branding, ISO file, AI assistant.
-The Arc theme's own blue highlight is still used inside windows.
+Test version. It runs from a USB stick and has no hard disk installer yet.
