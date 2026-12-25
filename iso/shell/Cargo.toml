@@ -2,6 +2,9 @@
 name = "anadome-shell"
 version = "0.1.0"
 edition = "2021"
+# Debian 13 ships this Rust; resolver 3 picks library versions that work with it
+rust-version = "1.85"
+resolver = "3"
 
 [dependencies]
 gtk = "0.18"
