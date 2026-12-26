@@ -22,7 +22,7 @@ const CSS: &str = "
 
 /// Label, icon file name, program and arguments.
 const APPS: &[(&str, &str, &[&str])] = &[
-    ("Files", "files", &["pcmanfm"]),
+    ("Files", "files", &["anadome-files"]),
     ("Web", "web", &["firefox-esr"]),
     ("Notes", "note", &["mousepad"]),
     ("Photos", "photo", &["ristretto"]),
