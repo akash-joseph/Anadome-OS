@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Anadome Files
+Exec=anadome-files %f
+MimeType=inode/directory;
+NoDisplay=true
