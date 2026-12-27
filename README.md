@@ -4,7 +4,7 @@ A light desktop operating system with its own boot screen, desktop, file manager
 
 ## Why I made this
 
-My Mac's display stopped working. I had AppleCare+ and an appointment, and I took it to an Apple service center. It was the worst customer service I have ever had. Before even asking what was wrong, they told me they would not check or repair it. When I said I had AppleCare+, they told me they didn't care. So why was I given an appointment at all?
+My Mac's display stopped working. I had AppleCare+ and an appointment, so I rode my scooter to an Apple service center, around two hours away. It was the worst customer service I have ever had. Before even asking what was wrong, they told me they would not check or repair it, and asked me to come another day. When I said I had AppleCare+, they told me they didn't care. So why was I given an appointment at all?
 
 They were very rude. They behaved as if they owned something so big that I was someone they could simply ignore.
 
@@ -52,8 +52,6 @@ Ideas, bug reports and pull requests are welcome. Good places to start: a hard d
 
 ## Credits and license
 
-Built with the help of Claude, an AI coding assistant.
-
 Anadome's own code and artwork are released under the [MIT License](LICENSE). The ISO also contains Debian packages and firmware, which keep their own licenses. Their sources are available from [Debian](https://www.debian.org/distrib/packages).
 
-Anadome is an independent student project. It is not affiliated with or endorsed by Apple, Anthropic or Debian.
+Anadome is an independent student project. It is not affiliated with or endorsed by Apple or Debian.
