@@ -1,6 +1,6 @@
 # Anadome 0.1
 
-A light, fast desktop OS with its own boot screen and desktop, built on the Linux kernel and a minimal Debian 13. A student project.
+A light, fast desktop OS with its own boot screen and desktop, built on the Linux kernel and a minimal Debian 13.
 
 ## Build the ISO
 
