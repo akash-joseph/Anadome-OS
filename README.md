@@ -1,6 +1,6 @@
 # Anadome OS
 
-A lightweight desktop operating system built on the Linux kernel and a minimal Debian 13 base, with a desktop environment, file manager and web browser written in Rust.
+A lightweight desktop operating system built on the Linux kernel and a minimal Debian 13 base, with a custom desktop shell, file manager and web browser written in Rust.
 
 ## Screens
 
