@@ -1,6 +1,6 @@
 # Anadome OS
 
-A light desktop operating system with its own boot screen, desktop, file manager and web browser. Built on the Linux kernel and a minimal Debian 13, with the desktop written in Rust.
+A lightweight desktop operating system built on the Linux kernel and a minimal Debian 13 base, with a desktop environment, file manager and web browser written in Rust.
 
 ## Screens
 
@@ -24,7 +24,6 @@ The first version was made in just 24 hours.
 
 ## What's in it
 
-- Its own boot screen
 - A top bar, dock, app launcher and date widget
 - **Anadome Files**, a file manager
 - **Anadome Web**, a browser window built on the WebKit engine, with Firefox included as well
