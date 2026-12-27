@@ -1,2 +1,5 @@
 [Default Applications]
 inode/directory=anadome-files.desktop
+text/html=anadome-web.desktop
+x-scheme-handler/http=anadome-web.desktop
+x-scheme-handler/https=anadome-web.desktop
