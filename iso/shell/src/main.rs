@@ -23,13 +23,12 @@ const CSS: &str = "
 /// Label, icon file name, program and arguments.
 const APPS: &[(&str, &str, &[&str])] = &[
     ("Files", "files", &["anadome-files"]),
-    ("Web", "web", &["firefox-esr"]),
+    ("Web", "web", &["anadome-web"]),
     ("Notes", "note", &["mousepad"]),
     ("Photos", "photo", &["ristretto"]),
     ("Music", "music", &["audacious"]),
     ("Terminal", "term", &["lxterminal"]),
     ("Settings", "set", &["xfce4-settings-manager"]),
-    ("Install Claude", "get", &["firefox-esr", "https://code.claude.com/docs/en/desktop-linux"]),
 ];
 
 fn launch(command: &[&str]) {
