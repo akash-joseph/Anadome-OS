@@ -1,4 +1,4 @@
-# Anadome
+# Anadome OS
 
 A light desktop operating system with its own boot screen, desktop, file manager and web browser. Built on the Linux kernel and a minimal Debian 13, with the desktop written in Rust.
 
