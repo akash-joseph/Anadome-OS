@@ -54,4 +54,4 @@ Ideas, bug reports and pull requests are welcome. Good places to start: a hard d
 
 Anadome's own code and artwork are released under the [MIT License](LICENSE). The ISO also contains Debian packages and firmware, which keep their own licenses. Their sources are available from [Debian](https://www.debian.org/distrib/packages).
 
-Anadome is an independent student project. It is not affiliated with or endorsed by Apple or Debian.
+Anadome is an independent project. It is not affiliated with or endorsed by Apple or Debian.
