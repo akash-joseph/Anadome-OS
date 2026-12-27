@@ -2,6 +2,16 @@
 
 A light desktop operating system with its own boot screen, desktop, file manager and web browser. Built on the Linux kernel and a minimal Debian 13, with the desktop written in Rust.
 
+## Screens
+
+These are the design screens Anadome is built from, not captures of the running system. Some details differ in the current build.
+
+| Boot screen | Desktop |
+|---|---|
+| ![Boot screen](design/screens/boot.png) | ![Desktop](design/screens/desktop.png) |
+| **Files** | **App launcher** |
+| ![Anadome Files](design/screens/files.png) | ![App launcher](design/screens/launcher.png) |
+
 ## Why I made this
 
 My Mac's display stopped working. I had AppleCare+ and an appointment, so I rode my scooter to an Apple service center, around two hours away. It was the worst customer service I have ever had. Before even asking what was wrong, they told me they would not check or repair it, and asked me to come another day. When I said I had AppleCare+, they told me they didn't care. So why was I given an appointment at all?
