@@ -8,6 +8,7 @@ resolver = "3"
 
 [dependencies]
 gtk = "0.18"
+webkit2gtk = { version = "2.0", features = ["v2_26"] }
 
 [profile.release]
 lto = true
