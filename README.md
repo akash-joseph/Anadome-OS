@@ -14,7 +14,7 @@ These are the design screens Anadome is built from, not captures of the running 
 
 ## Why I made this
 
-My Mac's display stopped working. I had AppleCare+ and an appointment, so I rode my scooter to an Apple service center, around two hours away. It was the worst customer service I have ever had. Before even asking what was wrong, they told me they would not check or repair it, and asked me to come another day. When I said I had AppleCare+, they told me they didn't care. So why was I given an appointment at all?
+My Mac's display stopped working. I have AppleCare+, and I had a scheduled appointment at an Apple service center to get my Mac checked. I rode my scooter there for that appointment, around two hours away. It was the worst customer service I have ever had. Before even asking what was wrong, they told me they would not check or repair it, and asked me to come another day. When I said I had AppleCare+, they told me they didn't care. So why was I given a scheduled appointment at all?
 
 They were very rude. They behaved as if they owned something so big that I was someone they could simply ignore.
 
