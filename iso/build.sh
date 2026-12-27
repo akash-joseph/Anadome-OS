@@ -19,7 +19,7 @@ lb config \
 cat > config/package-lists/anadome.list.chroot <<'EOF'
 live-boot live-config live-config-systemd
 plymouth xorg xfwm4 xfconf xfce4-settings picom feh lightdm lightdm-gtk-greeter
-libgtk-3-0t64 librsvg2-common dbus-x11
+libgtk-3-0t64 libwebkit2gtk-4.1-0 bubblewrap xdg-dbus-proxy librsvg2-common dbus-x11
 pcmanfm lxterminal mousepad ristretto audacious firefox-esr
 network-manager network-manager-gnome sudo fonts-inter
 firmware-iwlwifi firmware-realtek firmware-atheros firmware-misc-nonfree
@@ -40,9 +40,9 @@ rsvg-convert -w 1920 -h 1200 "$src/art/wallpaper.svg" -o "$theme/wallpaper.png"
 cp "$theme/wallpaper.png" "$inc/usr/share/backgrounds/anadome.png"
 
 cp "$src"/icons/*.svg "$inc/usr/share/anadome/icons/"
-install -m755 "$src/shell/target/release/anadome-shell" "$src/shell/target/release/anadome-files" "$inc/usr/local/bin/"
+install -m755 "$src/shell/target/release/anadome-shell" "$src/shell/target/release/anadome-files" "$src/shell/target/release/anadome-web" "$inc/usr/local/bin/"
 mkdir -p "$inc/usr/share/applications" "$inc/etc/xdg"
-cp "$src/files/anadome-files.desktop" "$inc/usr/share/applications/"
+cp "$src/files/anadome-files.desktop" "$src/files/anadome-web.desktop" "$inc/usr/share/applications/"
 cp "$src/files/mimeapps.list" "$inc/etc/xdg/"
 install -m755 "$src/files/anadome-session" "$inc/usr/local/bin/"
 cp "$src/files/anadome.desktop" "$inc/usr/share/xsessions/"
